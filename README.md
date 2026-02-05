@@ -2,7 +2,7 @@
 
 ## Access the Web Map
 You can access the interactive web map here:  
-[Open Web Map](INSERT_YOUR_MAP_URL_HERE)
+[Open Web Map]()
 
 ---
 
@@ -15,30 +15,28 @@ Below are screenshots of the four layers in the web map:
 | Layer 2 | ![Layer 2 Screenshot](screenshots/2.png) |
 | Layer 3 | ![Layer 3 Screenshot](screenshots/3.png) |
 
-> Make sure to save your images in a `screenshots/` folder inside the repository.
-
 ---
 
 ## Examined Geographic Area
-The geographic area covered in this project is:  
-**INSERT GEOGRAPHIC AREA HERE**  
+The geographic area covered in this project is Seattle
+
 
 ---
 
 ## Available Zoom Levels
-The following zoom levels are available for each tile set:
 
 | Tile Set | Min Zoom | Max Zoom |
 |----------|----------|----------|
-| Tile Set 1 | X | Y |
-| Tile Set 2 | X | Y |
-| Tile Set 3 | X | Y |
-| Tile Set 4 | X | Y |
+| Tile Set 1 | 3 | 15 |
+| Tile Set 2 | 3 | 15 |
+| Tile Set 3 | 3 | 15 |
+
+I did not complete Tile set 4
 
 ---
 
 ## Tile Set Descriptions
-1. **Tile Set 1** – INSERT DESCRIPTION (e.g., “Shows city streets and landmarks.”)  
-2. **Tile Set 2** – INSERT DESCRIPTION (e.g., “High-resolution satellite imagery.”)  
-3. **Tile Set 3** – INSERT DESCRIPTION (e.g., “Hydrology layer showing rivers and lakes.”)  
-4. **Tile Set 4** – INSERT DESCRIPTION (e.g., “Topographic elevation layer.”)
+1. **Tile Set 1** –  Shows city streets and landmarks.  
+2. **Tile Set 2** – Shows bike paths in Seattle
+3. **Tile Set 3** – Combines the basemap of Seattle with the Bike paths of Seattle
+
